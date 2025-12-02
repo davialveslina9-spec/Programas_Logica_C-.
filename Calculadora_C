@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Adicionando programa em C"
+git branch -M main
+git remote add origin https://github.com/SEU_USUARIO/Programas_Logica_C.git
+git push -u origin main
